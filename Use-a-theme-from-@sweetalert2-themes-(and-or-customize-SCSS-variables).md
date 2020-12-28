@@ -13,7 +13,7 @@ The default `provideSwal` function is equivalent to doing this:
 
 ```ts
 SweetAlert2Module.forRoot({
-    provideSwal: () => import('sweetalert2')
+  provideSwal: () => import('sweetalert2')
 })
 ```
 
@@ -21,7 +21,7 @@ In your AppModule, let's override the default and load the unstyled version of S
 
 ```ts
 SweetAlert2Module.forRoot({
-    provideSwal: () => import('sweetalert2/dist/sweetalert2.js')
+  provideSwal: () => import('sweetalert2/dist/sweetalert2.js')
 })
 ```
 
@@ -69,7 +69,7 @@ If you have SCSS enabled, you could also avoid editing `angular.json` and import
 
 // Your app root styles
 body {
-    font-family: sans-serif;
+  font-family: sans-serif;
 }
 ```
 
