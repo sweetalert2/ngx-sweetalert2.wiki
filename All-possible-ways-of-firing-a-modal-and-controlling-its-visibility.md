@@ -2,7 +2,7 @@ In this guide we'll assume you are using the `<swal>` component, as the `[swal]`
 
 ## `[swal]` directive
 
-The simplest way is to use both `<swal>` to declare the body of the modal, and the `[swal]` directive as a trigger on another element.
+The simplest way to show a modal is to use both `<swal>` to declare the body of the modal, and the `[swal]` directive as a trigger on another element.
 When that element is **clicked**, and only on this condition, the modal will be fired.
 
 ```html
